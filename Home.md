@@ -1,6 +1,6 @@
-Welcome to the vpype wiki!
+# vpype wiki
 
-Roadma:
+## Roadmap
 
 - multi-layer support ([proposal](https://github.com/abey79/vpype/wiki/Layers))
 - `optimize` (path simplification, based on [axi](https://github.com/fogleman/axi) or [svgsort](https://github.com/inconvergent/svgsort)?)
