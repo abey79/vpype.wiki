@@ -1,6 +1,9 @@
 Welcome to the vpype wiki!
 
-TOC:
+Roadma:
 
-- [Layer support proposal](https://github.com/abey79/vpype/wiki/Layers)
+- multi-layer support ([proposal](https://github.com/abey79/vpype/wiki/Layers))
+- `optimize` (path simplification, based on [axi](https://github.com/fogleman/axi)?)
+- direct AxiDraw control (based on [axi](https://github.com/fogleman/axi)?)
+- send to RPi (based only [saxi](https://github.com/nornagon/saxi)?)
 
