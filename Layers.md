@@ -10,11 +10,11 @@ The state passed from on command to the next is now a map of layer ID to MultiLi
 
 ### Commands
 
-`frame`, `hatched`, `random`, `script`
+`frame`, `hatched`, `random`, `script`, `line`, `rect`, `circle`
 
 ### Proposal
 
-New `-l, --layer ID|new` option. If layer ID doesn't exist yet, it is created. If `new` is passed, a new layer is created with the lowest unused ID. If no `--layer` option is provided, `new` is assumed
+New `-l, --layer ID|new` option. If layer ID doesn't exist yet, it is created. If `new` is passed, a new layer is created with the lowest unused ID. If no `--layer` option is provided, the last target layer is used. If no target layer exists, a new layer with id 1 is created.
 
 ### Examples
 
